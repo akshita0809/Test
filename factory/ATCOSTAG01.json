@@ -1,0 +1,9 @@
+{
+	"name": "ATCOSTAG01",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7061e229-7647-453c-8d1b-04711cd411a7",
+		"tenantId": "d18895cc-999c-43f0-acda-6b008393110a"
+	}
+}
